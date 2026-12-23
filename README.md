@@ -117,13 +117,30 @@ These are the controls built into the app today.
 
 ## Screenshots and Demo
 
-| Item | Link |
-|---|---|
-| Diary / Today screen | [Screenshot] |
-| Food search or barcode scan | [Screenshot] |
-| Brain AI Coach chat with an approval card | [Screenshot] |
-| Trends charts | [Screenshot] |
-| 2-minute demo video | [Demo video link] |
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/today-diary.png" alt="Diary / Today screen with calorie and macro rings" width="220" /><br />
+      <sub>Diary / Today screen</sub>
+    </td>
+    <td align="center">
+      <img src="screenshots/food-search.png" alt="Food search and barcode scan screen" width="220" /><br />
+      <sub>Food search or barcode scan</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/ai-coach.png" alt="Brain AI Coach chat screen" width="220" /><br />
+      <sub>Brain AI Coach chat</sub>
+    </td>
+    <td align="center">
+      <img src="screenshots/trends.png" alt="Trends screen with monthly calendar and weight graph" width="220" /><br />
+      <sub>Trends charts</sub>
+    </td>
+  </tr>
+</table>
+
+Video demo coming soon.
 
 ---
 
