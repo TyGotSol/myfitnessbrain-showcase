@@ -1,6 +1,6 @@
 # MyFitnessBrain: Local-First iOS Fitness and Nutrition App with a Guardrailed AI Coach
 
-**Tyriq Gholston** | Raleigh, NC | Cisco CCNA (Dec 2026) | Cisco CCST Networking | CompTIA Security+ (in progress) | AAS Cybersecurity, Wake Tech (in progress)
+**Tyriq Gholston** | Raleigh, NC | Cisco CCNA (Dec 2026) | Cisco CCST Networking | CompTIA Security+ (in progress) | AAS Cybersecurity, Wake Tech
 
 MyFitnessBrain is an iOS fitness and nutrition app I built that keeps all personal data on the device. It has no backend and no user accounts, and it includes an AI coach ("Brain") that can read and write the on-device SQLite database through 21 local tools, with each risky action gated by user approval.
 
@@ -117,13 +117,30 @@ These are the controls built into the app today.
 
 ## Screenshots and Demo
 
-| Item | Link |
-|---|---|
-| Diary / Today screen | [Screenshot] |
-| Food search or barcode scan | [Screenshot] |
-| Brain AI Coach chat with an approval card | [Screenshot] |
-| Trends charts | [Screenshot] |
-| 2-minute demo video | [Demo video link] |
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/today-diary.png" alt="Diary / Today screen with calorie and macro rings" width="220" /><br />
+      <sub>Diary / Today screen</sub>
+    </td>
+    <td align="center">
+      <img src="screenshots/food-search.png" alt="Food search and barcode scan screen" width="220" /><br />
+      <sub>Food search or barcode scan</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="screenshots/ai-coach.png" alt="Brain AI Coach chat screen" width="220" /><br />
+      <sub>Brain AI Coach chat</sub>
+    </td>
+    <td align="center">
+      <img src="screenshots/trends.png" alt="Trends screen with monthly calendar and weight graph" width="220" /><br />
+      <sub>Trends charts</sub>
+    </td>
+  </tr>
+</table>
+
+Video demo coming soon.
 
 ---
 
@@ -136,6 +153,6 @@ The source code is private and not open source. I can grant read-only access on 
 ## Contact
 
 - **LinkedIn:** [linkedin.com/in/tyriq-gholston-60397a290](https://www.linkedin.com/in/tyriq-gholston-60397a290)
-- **Email:** [Email address]
+- **Email:** [demeatress10@gmail.com](mailto:demeatress10@gmail.com)
 
 *Facts in this showcase come from the MyFitnessBrain `main` branch, v1.1.0, as of Dec 2026.*
