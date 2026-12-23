@@ -1,6 +1,6 @@
 # MyFitnessBrain: Local-First iOS Fitness and Nutrition App with a Guardrailed AI Coach
 
-**Tyriq Gholston** | Raleigh, NC | Cisco CCNA (Dec 2026) | Cisco CCST Networking | CompTIA Security+ (in progress) | AAS Cybersecurity, Wake Tech (in progress)
+**Tyriq Gholston** | Raleigh, NC | Cisco CCNA (Dec 2026) | Cisco CCST Networking | CompTIA Security+ (in progress) | AAS Cybersecurity, Wake Tech
 
 MyFitnessBrain is an iOS fitness and nutrition app I built that keeps all personal data on the device. It has no backend and no user accounts, and it includes an AI coach ("Brain") that can read and write the on-device SQLite database through 21 local tools, with each risky action gated by user approval.
 
@@ -153,6 +153,6 @@ The source code is private and not open source. I can grant read-only access on 
 ## Contact
 
 - **LinkedIn:** [linkedin.com/in/tyriq-gholston-60397a290](https://www.linkedin.com/in/tyriq-gholston-60397a290)
-- **Email:** [Email address]
+- **Email:** [demeatress10@gmail.com](mailto:demeatress10@gmail.com)
 
 *Facts in this showcase come from the MyFitnessBrain `main` branch, v1.1.0, as of Dec 2026.*
